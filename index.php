@@ -8,6 +8,10 @@
  * All Rights Reserved.
  ************************************************************************************/
 
+// Suppress deprecated/notice errors for PHP 7.4+ compatibility
+error_reporting(E_ALL & ~E_DEPRECATED & ~E_NOTICE & ~E_STRICT & ~E_WARNING);
+ini_set('display_errors', '0');
+
 //Overrides GetRelatedList : used to get related query
 //TODO : Eliminate below hacking solution
 include_once 'config.php';
