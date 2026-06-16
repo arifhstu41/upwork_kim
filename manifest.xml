@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<module>
+    <type>entity</type>
+    <name>TestModule</name>
+    <label>Test Module</label>
+    <parent>Tools</parent>
+    <version>1.0</version>
+    <dependencies>
+        <vtiger_version>7.3.0</vtiger_version>
+        <vtiger_max_version>7.*</vtiger_max_version>
+    </dependencies>
+    <tables>
+        <table>
+            <name>vtiger_testmodule</name>
+            <sql><![CDATA[CREATE TABLE IF NOT EXISTS `vtiger_testmodule` (
+                `testmoduleid` int(19) NOT NULL,
+                `subject` varchar(255) DEFAULT NULL,
+                `test_date` date DEFAULT NULL,
+                `status` varchar(255) DEFAULT NULL,
+                `is_active` int(1) DEFAULT 0,
+                `amount` decimal(25,8) DEFAULT NULL,
+                PRIMARY KEY (`testmoduleid`)
+            ) ENGINE=InnoDB DEFAULT CHARSET=utf8]]></sql>
+        </table>
+        <table>
+            <name>vtiger_testmodulecf</name>
+            <sql><![CDATA[CREATE TABLE IF NOT EXISTS `vtiger_testmodulecf` (
+                `testmoduleid` int(19) NOT NULL,
+                PRIMARY KEY (`testmoduleid`)
+            ) ENGINE=InnoDB DEFAULT CHARSET=utf8]]></sql>
+        </table>
+    </tables>
+</module>
